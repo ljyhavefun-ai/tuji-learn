@@ -121,10 +121,6 @@ scripts/                 init_workspace.py、check_paper.py、export_docx.py
 docs/                    版本修订说明与 v4.1 人用归档版（运行时不读）
 ```
 
-## 已知局限
-
-已通过多场景离线对照评测与脚本历史样本回归验证，但**尚未跟完一门完整的真实学期课程或长周期赛事**；`docs/v4.1-人用版/` 为早期网页复制粘贴归档版，未同步至 v5。
-
 ## 许可与致谢
 
-MIT License © 2026 ljyhavefun-ai。学习工作区、「讲过不等于学会」等设计参考了 Matt Pocock 的 [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach)（MIT）。
+MIT License © 2026 ljyhavefun-ai。学习工作区、「讲过不等于学会」等设计参考了 Matt Pocock 的 [teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach)（MIT）。欢迎 Star、提 Issue 或提交 PR 一起完善！
