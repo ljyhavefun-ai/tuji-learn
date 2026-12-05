@@ -34,7 +34,7 @@
 ## 核心能力：三条主路径 + 两套随插机制
 
 <p align="center">
-  <img src="assets/architecture-flow.jpg" alt="tuji-learn Architecture Flow" width="100%" />
+  <img src="assets/architecture-flow.jpg" alt="tuji-learn 系统架构：目标引路层 × 确定性执行引擎" width="100%" />
 </p>
 
 | 路径 / 机制 | 适合什么场景 | 怎么带你走 | 核心产出 |
@@ -47,7 +47,21 @@
 
 ---
 
+## 杀手锏：第一性原理「定向前置裁剪」
+
+传统自学最容易半途而废的原因，是被迫从头啃完一整本先修教材。`tuji-learn` 从你的目标任务反向裁剪，**先明确写清砍掉哪些不学**，只补最核心的 30%，最后直接拿主任务的真实题目桥接验收：
+
+<p align="center">
+  <img src="assets/prerequisite-pruning.jpg" alt="第一性原理：学自控原理前如何定向补复变函数" width="100%" />
+</p>
+
+---
+
 ## 它凭什么比「直接问 AI」更可靠？
+
+<p align="center">
+  <img src="assets/benchmark-guardrails.jpg" alt="真实离线评测与四大防翻车护栏" width="100%" />
+</p>
 
 - **四档证据标记（R2）**：严格区分 `【原文】`（须在源文件搜到连续 ≥8 字原句）、`【释义】`、`【待核验】`、`【AI 自编】`；计算题**只用资料原题数据**（R3），插图**只用原图**（R4）。
 - **学会要有可见证据（R7）**：只有学习者复述或实操输出才记「通过 / 部分通过 / 未通过 / 待答」；口头说「写对了」不贴输出一律记「待答」。
