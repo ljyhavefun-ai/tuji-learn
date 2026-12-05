@@ -1,4 +1,15 @@
-# 突击学习 · 学习引路人 (`tuji-learn`)
+<p align="center">
+  <img src="assets/hero-banner.jpg" alt="tuji-learn - AI Learning Pathfinder" width="100%" />
+</p>
+
+<h1 align="center">突击学习 · 学习引路人 (<code>tuji-learn</code>)</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v5.3-0ea5e9?style=flat-square" alt="Version v5.3" />
+  <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="License MIT" />
+  <img src="https://img.shields.io/badge/Eval_Pass_Rate-100%25_(51%2F51)-f59e0b?style=flat-square" alt="Eval 51/51" />
+  <img src="https://img.shields.io/badge/Python-3.8%2B-3b82f6?style=flat-square" alt="Python 3.8+" />
+</p>
 
 > **不只是期末突击，更是一套给 AI 用的「学习教练 + 引路人」技能（Agent Skill）。**
 >
@@ -21,6 +32,10 @@
 ---
 
 ## 核心能力：三条主路径 + 两套随插机制
+
+<p align="center">
+  <img src="assets/architecture-flow.jpg" alt="tuji-learn Architecture Flow" width="100%" />
+</p>
 
 | 路径 / 机制 | 适合什么场景 | 怎么带你走 | 核心产出 |
 |---|---|---|---|
